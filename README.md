@@ -1,6 +1,6 @@
 DEMÉTRIOS DA SILVA CRUZ
  Técnico Mecânico
- demetrioscruz3@gmail.com Rua 54, N° 113-A, Cidade Nova, Manaus
+ 
  Prezado Gerente de Contratação,
  Sinto-me profundamente atraído pela dedicação da sua empresa em garantir a operação eficiente, 
 segura e contínua de máquinas e equipamentos industriais. Seu compromisso com a produtividade e 
